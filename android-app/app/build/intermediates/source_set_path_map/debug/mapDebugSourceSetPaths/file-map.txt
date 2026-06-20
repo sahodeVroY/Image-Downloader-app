@@ -1,0 +1,59 @@
+com.imagedownloader.android.app-foundation-release-0 C:\Users\sahod\.gradle\caches\8.13\transforms\013259cbf4c3c9ee112d45cb2b84f72e\transformed\foundation-release\res
+com.imagedownloader.android.app-recyclerview-1.1.0-1 C:\Users\sahod\.gradle\caches\8.13\transforms\0c720416f202293ec021606265e87849\transformed\recyclerview-1.1.0\res
+com.imagedownloader.android.app-lifecycle-viewmodel-ktx-2.6.2-2 C:\Users\sahod\.gradle\caches\8.13\transforms\10b5c6faf49f7a7f2c18963534eee15c\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.imagedownloader.android.app-appcompat-1.6.1-3 C:\Users\sahod\.gradle\caches\8.13\transforms\18ca7988f20774f004f23a62298e8443\transformed\appcompat-1.6.1\res
+com.imagedownloader.android.app-coordinatorlayout-1.1.0-4 C:\Users\sahod\.gradle\caches\8.13\transforms\19e0d43d391b2a4bd63de95a5db077f0\transformed\coordinatorlayout-1.1.0\res
+com.imagedownloader.android.app-material3-release-5 C:\Users\sahod\.gradle\caches\8.13\transforms\1ae1f73d2cd83c485ed0d50fcc64ac56\transformed\material3-release\res
+com.imagedownloader.android.app-emoji2-1.3.0-6 C:\Users\sahod\.gradle\caches\8.13\transforms\2208369d2d01f7d273c6bc540c8c9646\transformed\emoji2-1.3.0\res
+com.imagedownloader.android.app-appcompat-resources-1.6.1-7 C:\Users\sahod\.gradle\caches\8.13\transforms\2e626958cf14a2c46ba473b9fab91c4c\transformed\appcompat-resources-1.6.1\res
+com.imagedownloader.android.app-profileinstaller-1.3.1-8 C:\Users\sahod\.gradle\caches\8.13\transforms\36509c98a8bc250c1973cb0b65714578\transformed\profileinstaller-1.3.1\res
+com.imagedownloader.android.app-animation-core-release-9 C:\Users\sahod\.gradle\caches\8.13\transforms\3cb116ee33f845c7894ae30addefc600\transformed\animation-core-release\res
+com.imagedownloader.android.app-ui-geometry-release-10 C:\Users\sahod\.gradle\caches\8.13\transforms\3da51c2b466c4b9db2179042778da623\transformed\ui-geometry-release\res
+com.imagedownloader.android.app-lifecycle-livedata-2.6.2-11 C:\Users\sahod\.gradle\caches\8.13\transforms\3e44488569f24101f5a4fdd7138176e2\transformed\lifecycle-livedata-2.6.2\res
+com.imagedownloader.android.app-core-runtime-2.2.0-12 C:\Users\sahod\.gradle\caches\8.13\transforms\46c98ac392fce085539524a97876f370\transformed\core-runtime-2.2.0\res
+com.imagedownloader.android.app-runtime-saveable-release-13 C:\Users\sahod\.gradle\caches\8.13\transforms\4d52b528e2e3fae35567e3b1a82ec0db\transformed\runtime-saveable-release\res
+com.imagedownloader.android.app-runtime-release-14 C:\Users\sahod\.gradle\caches\8.13\transforms\609c1b00b10de7efc12d461a11abb089\transformed\runtime-release\res
+com.imagedownloader.android.app-savedstate-ktx-1.2.1-15 C:\Users\sahod\.gradle\caches\8.13\transforms\615ecf80ad93b8a238b4ae32f85dd749\transformed\savedstate-ktx-1.2.1\res
+com.imagedownloader.android.app-core-ktx-1.13.1-16 C:\Users\sahod\.gradle\caches\8.13\transforms\64fc8caf207694f3920c43aa7335245b\transformed\core-ktx-1.13.1\res
+com.imagedownloader.android.app-activity-compose-1.9.0-17 C:\Users\sahod\.gradle\caches\8.13\transforms\6f560170e2933e61bc46fbd92d90527c\transformed\activity-compose-1.9.0\res
+com.imagedownloader.android.app-savedstate-1.2.1-18 C:\Users\sahod\.gradle\caches\8.13\transforms\767d25e892e18a8f4fc10d5739a0593d\transformed\savedstate-1.2.1\res
+com.imagedownloader.android.app-lifecycle-runtime-2.6.2-19 C:\Users\sahod\.gradle\caches\8.13\transforms\78a90ed354345383019ffeb68d9c6feb\transformed\lifecycle-runtime-2.6.2\res
+com.imagedownloader.android.app-customview-poolingcontainer-1.0.0-20 C:\Users\sahod\.gradle\caches\8.13\transforms\7ef2a77f6306f53600b00403d95a2ff4\transformed\customview-poolingcontainer-1.0.0\res
+com.imagedownloader.android.app-core-1.13.1-21 C:\Users\sahod\.gradle\caches\8.13\transforms\854d186f6c942d3e3a373c8817924b4d\transformed\core-1.13.1\res
+com.imagedownloader.android.app-animation-release-22 C:\Users\sahod\.gradle\caches\8.13\transforms\86cdc127f6bab76fcca22d570e9817b3\transformed\animation-release\res
+com.imagedownloader.android.app-activity-ktx-1.9.0-23 C:\Users\sahod\.gradle\caches\8.13\transforms\882e9993d3b174f0c7dc4682ce0939a5\transformed\activity-ktx-1.9.0\res
+com.imagedownloader.android.app-lifecycle-viewmodel-2.6.2-24 C:\Users\sahod\.gradle\caches\8.13\transforms\8fbbc788f84c13460ace80e034ebe2b0\transformed\lifecycle-viewmodel-2.6.2\res
+com.imagedownloader.android.app-fragment-1.3.6-25 C:\Users\sahod\.gradle\caches\8.13\transforms\9259bba686d361028a76e6095e0d3ae4\transformed\fragment-1.3.6\res
+com.imagedownloader.android.app-ui-tooling-release-26 C:\Users\sahod\.gradle\caches\8.13\transforms\92c064d5ba3b51f2470d8c51bf7e8545\transformed\ui-tooling-release\res
+com.imagedownloader.android.app-ui-graphics-release-27 C:\Users\sahod\.gradle\caches\8.13\transforms\938707dc4fdcf389cd2615c1adcbc9ec\transformed\ui-graphics-release\res
+com.imagedownloader.android.app-transition-1.5.0-28 C:\Users\sahod\.gradle\caches\8.13\transforms\98f3d9a908163e9ebf9a982907021abd\transformed\transition-1.5.0\res
+com.imagedownloader.android.app-lifecycle-viewmodel-savedstate-2.6.2-29 C:\Users\sahod\.gradle\caches\8.13\transforms\9ceb593a717402aa974f52ccae552b5c\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.imagedownloader.android.app-drawerlayout-1.1.1-30 C:\Users\sahod\.gradle\caches\8.13\transforms\a0326210aa5f00adf42964acd3f38f47\transformed\drawerlayout-1.1.1\res
+com.imagedownloader.android.app-cardview-1.0.0-31 C:\Users\sahod\.gradle\caches\8.13\transforms\a18683f803ab1f777f53b179bce48092\transformed\cardview-1.0.0\res
+com.imagedownloader.android.app-material-1.12.0-32 C:\Users\sahod\.gradle\caches\8.13\transforms\a29a8a69af0dcec9bd06248227182353\transformed\material-1.12.0\res
+com.imagedownloader.android.app-ui-tooling-data-release-33 C:\Users\sahod\.gradle\caches\8.13\transforms\a63a2bb28675eb0c674f45d850fe3576\transformed\ui-tooling-data-release\res
+com.imagedownloader.android.app-annotation-experimental-1.4.0-34 C:\Users\sahod\.gradle\caches\8.13\transforms\b3ea6073ba5e4d1310c1d9bd13982002\transformed\annotation-experimental-1.4.0\res
+com.imagedownloader.android.app-ui-text-release-35 C:\Users\sahod\.gradle\caches\8.13\transforms\b510bac1d68367039b974ff98707f5d5\transformed\ui-text-release\res
+com.imagedownloader.android.app-lifecycle-runtime-ktx-2.6.2-36 C:\Users\sahod\.gradle\caches\8.13\transforms\ba2392e2734076fa5b7ad86548f7d7d9\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.imagedownloader.android.app-emoji2-views-helper-1.3.0-37 C:\Users\sahod\.gradle\caches\8.13\transforms\bc95b32e9bd82d958a5251a6ea4362b6\transformed\emoji2-views-helper-1.3.0\res
+com.imagedownloader.android.app-foundation-layout-release-38 C:\Users\sahod\.gradle\caches\8.13\transforms\bd396c32927eeb4b49213d645d20dfd1\transformed\foundation-layout-release\res
+com.imagedownloader.android.app-material-ripple-release-39 C:\Users\sahod\.gradle\caches\8.13\transforms\bfb1c37bcd3eb5032d82fe33c749bd5e\transformed\material-ripple-release\res
+com.imagedownloader.android.app-ui-tooling-preview-release-40 C:\Users\sahod\.gradle\caches\8.13\transforms\bfc00a9b625751707261770a7f94c241\transformed\ui-tooling-preview-release\res
+com.imagedownloader.android.app-lifecycle-process-2.6.2-41 C:\Users\sahod\.gradle\caches\8.13\transforms\c2d3ae779c355c09e6603ee91ae92f5b\transformed\lifecycle-process-2.6.2\res
+com.imagedownloader.android.app-startup-runtime-1.1.1-42 C:\Users\sahod\.gradle\caches\8.13\transforms\ca7f2b0e5be1075ff7b4ac82d74a8484\transformed\startup-runtime-1.1.1\res
+com.imagedownloader.android.app-ui-release-43 C:\Users\sahod\.gradle\caches\8.13\transforms\cd5d71ed8c7a41edec6b83254f6623d3\transformed\ui-release\res
+com.imagedownloader.android.app-lifecycle-livedata-core-2.6.2-44 C:\Users\sahod\.gradle\caches\8.13\transforms\d4919a890fce405a971948b2b75ac84c\transformed\lifecycle-livedata-core-2.6.2\res
+com.imagedownloader.android.app-activity-1.9.0-45 C:\Users\sahod\.gradle\caches\8.13\transforms\d89cd04ad12ec60f7cfb519504236515\transformed\activity-1.9.0\res
+com.imagedownloader.android.app-material-release-46 C:\Users\sahod\.gradle\caches\8.13\transforms\d9fd09ce2e437ec950472f3b8ce18e95\transformed\material-release\res
+com.imagedownloader.android.app-viewpager2-1.0.0-47 C:\Users\sahod\.gradle\caches\8.13\transforms\da0b56d340c596dd74f1b5ff4dc33253\transformed\viewpager2-1.0.0\res
+com.imagedownloader.android.app-material-icons-core-release-48 C:\Users\sahod\.gradle\caches\8.13\transforms\e048e074271c32cb9facfc5a44681f40\transformed\material-icons-core-release\res
+com.imagedownloader.android.app-constraintlayout-2.0.1-49 C:\Users\sahod\.gradle\caches\8.13\transforms\eb4585baab5693e54b8644009926fb90\transformed\constraintlayout-2.0.1\res
+com.imagedownloader.android.app-ui-unit-release-50 C:\Users\sahod\.gradle\caches\8.13\transforms\fa87d3b89e0200b6314f1b7aad6b0bf3\transformed\ui-unit-release\res
+com.imagedownloader.android.app-ui-util-release-51 C:\Users\sahod\.gradle\caches\8.13\transforms\fa94e9ce2bde68a500ace0b5a85d81fb\transformed\ui-util-release\res
+com.imagedownloader.android.app-pngs-52 C:\Users\sahod\Desktop\Image Downloader app\android-app\app\build\generated\res\pngs\debug
+com.imagedownloader.android.app-resValues-53 C:\Users\sahod\Desktop\Image Downloader app\android-app\app\build\generated\res\resValues\debug
+com.imagedownloader.android.app-packageDebugResources-54 C:\Users\sahod\Desktop\Image Downloader app\android-app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.imagedownloader.android.app-packageDebugResources-55 C:\Users\sahod\Desktop\Image Downloader app\android-app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.imagedownloader.android.app-debug-56 C:\Users\sahod\Desktop\Image Downloader app\android-app\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.imagedownloader.android.app-debug-57 C:\Users\sahod\Desktop\Image Downloader app\android-app\app\src\debug\res
+com.imagedownloader.android.app-main-58 C:\Users\sahod\Desktop\Image Downloader app\android-app\app\src\main\res
